@@ -1,5 +1,7 @@
 # HasProxy Globe IP Changer
 
+[![Get it for Firefox](https://img.shields.io/badge/Firefox%20Add--ons-Install%20Live-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/hasproxy-globe-ip-changer/)
+
 One-click residential proxy switcher for **Chrome (MV3)** and **Firefox (MV3)** featuring an interactive **3D dotted Earth globe**, **200+ exit countries**, **sticky sessions with automatic port rotation**, **WebRTC leak guard**, and **custom proxy support**.
 
 ![HasProxy Globe IP Changer Preview](store-assets/screenshot-1280x800.png)
